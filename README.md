@@ -8,6 +8,7 @@ Database stores:
 - 1
 - 2
 
-Table Name | Description
-Hospital | sfjnaifkmlqaodoawlmkcs
-Doctors | iaufhskcniofqjamopfac
+| Table Name | Description |
+|------------|-------------|
+| Hospital | sfjnaifkmlqaodoawlmkcs |
+| Doctors | iaufhskcniofqjamopfac |
